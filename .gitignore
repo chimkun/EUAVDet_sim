@@ -1,0 +1,13 @@
+# file
+test.py
+*.jpg
+data_preprocess.py
+
+# python specific
+__pycache__/
+*.pyc
+*.pyo
+
+# folder
+dataset
+weights
